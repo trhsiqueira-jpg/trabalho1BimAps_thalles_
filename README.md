@@ -1,1 +1,1 @@
-# trabalho1BimAps_thalles_
+O processo deu início na separação de profissão e cada função que cada um e responsável, a partir desse ponto deu inicio ao diagrama. A criação foi feita através do programa Clickcharts começando a separar os “atores” que no caso seria a pessoa principal de cada função. A partir desse ponto criamos os balões que é onde sera definida as funções de cada e por fim ligamos os balões nos atores 
